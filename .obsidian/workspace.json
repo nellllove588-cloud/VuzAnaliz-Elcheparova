@@ -41,7 +41,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 288.16668701171875
   },
   "right": {
     "id": "da35cbea77e0b159",
@@ -189,9 +189,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bfaba69b51850498",
+  "active": "0f0c17bea8b23be5",
   "lastOpenFiles": [
-    "Untitled",
-    "Report.md"
+    "Untitled.md",
+    "Report.md",
+    "Untitled"
   ]
 }
